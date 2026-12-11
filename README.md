@@ -1,5 +1,8 @@
 # gc-simulator
 
+[![CI](https://github.com/iwang-1/gc-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/iwang-1/gc-simulator/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Three garbage collection strategies on a small simulated heap, in Rust.
 
 - **Reference counting**: replays a text script (`Ref Stack 1 2`, `Ref Heap 3 1 4`, `Pop`) and tracks per-cell counts, freeing cells recursively when a count reaches zero.
